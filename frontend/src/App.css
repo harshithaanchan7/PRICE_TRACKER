@@ -1,0 +1,514 @@
+
+/* ==============================
+   GLOBAL THEME
+================================ */
+
+body {
+  background-color: #F5F5DC;
+  color: #333333;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.dashboard-page,
+.products-page,
+.history-page {
+  min-height: 100vh;
+  background-color: #F5F5DC;
+}
+
+h1, h2, h3 {
+  color: #A0522D;
+}
+
+p {
+  color: #333333;
+}
+
+/* ==============================
+   NAVBAR
+================================ */
+
+.navbar {
+  background-color: #A0522D;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logo {
+  color: #F5F5DC;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar nav span {
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar nav span:hover {
+  color: #F4A460;
+}
+
+/* ==============================
+   MAIN CONTENT
+================================ */
+
+.dashboard-content {
+  padding: 35px 5%;
+}
+
+.welcome-section {
+  margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #76513D;
+}
+
+/* ==============================
+   STATS CARDS
+================================ */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.stat-card,
+.overview-card {
+  background-color: #FFFFFF;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(160, 82, 45, 0.10);
+}
+
+.stat-card h3,
+.overview-card h3 {
+  color: #A0522D;
+  margin-bottom: 12px;
+}
+
+.stat-card h2 {
+  color: #E35336;
+  font-size: 30px;
+}
+
+/* ==============================
+   PRODUCT SECTIONS
+================================ */
+
+.tracked-section,
+.activity-section,
+.tracking-overview {
+  margin-top: 35px;
+}
+
+.section-heading,
+.products-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.product-container,
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background-color: #FFFFFF;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(160, 82, 45, 0.10);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card h3 {
+  margin-bottom: 15px;
+}
+
+.product-card p {
+  margin: 10px 0;
+  color: #555555;
+}
+
+/* PRODUCT IMAGES */
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #F5F5DC;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  padding: 10px;
+}
+
+/* ==============================
+   BUTTONS
+================================ */
+
+button {
+  background-color: #E35336;
+  color: #FFFFFF;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #A0522D;
+  transform: translateY(-2px);
+}
+
+.section-heading button {
+  background-color: #E35336;
+}
+
+.view-all {
+  color: #A0522D;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* ==============================
+   PRODUCT FILTERS
+================================ */
+
+.products-page {
+  padding: 35px 5%;
+}
+
+.product-filters {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+input,
+select {
+  background-color: #FFFFFF;
+  border: 1px solid #D8B9A4;
+  color: #333333;
+  padding: 12px;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #E35336;
+}
+
+/* ==============================
+   TRACKING OVERVIEW
+================================ */
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ==============================
+   PRICE HISTORY
+================================ */
+
+.history-page {
+  padding: 35px 5%;
+}
+
+.history-card,
+.chart-card,
+.alert-card {
+  background-color: #FFFFFF;
+  padding: 25px;
+  border-radius: 14px;
+  margin: 20px 0;
+  box-shadow: 0 3px 12px rgba(160, 82, 45, 0.10);
+}
+
+.history-card h2,
+.chart-card h2,
+.alert-card h2 {
+  color: #A0522D;
+  margin-bottom: 15px;
+}
+
+.history-card svg {
+  max-width: 100%;
+}
+
+.history-card polyline {
+  stroke: #E35336;
+}
+
+/* ==============================
+   ADD PRODUCT
+================================ */
+
+.add-product-page {
+  min-height: 100vh;
+  background-color: #F5F5DC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.add-product-card {
+  background-color: #FFFFFF;
+  padding: 35px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(160, 82, 45, 0.12);
+}
+
+.add-product-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.add-product-card label {
+  color: #A0522D;
+  font-weight: 600;
+}
+
+.add-product-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .stats-container,
+  .product-container,
+  .products-grid,
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-filters {
+    flex-direction: column;
+  }
+
+  .products-heading,
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+/* ---------------- AI price assistant (ChatBot.jsx) ---------------- */
+.chatbot-toggle {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 26px;
+  padding: 0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.chatbot-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: min(380px, calc(100vw - 32px));
+  height: min(560px, calc(100vh - 48px));
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  z-index: 1000;
+  color: #333;
+}
+
+.chatbot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #a0522d;
+  color: #fff;
+}
+
+.chatbot-header button {
+  background: transparent;
+  color: #fff;
+  padding: 4px 8px;
+}
+
+.chatbot-mode {
+  margin-left: 8px;
+  font-size: 0.75em;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.chatbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #faf6f2;
+}
+
+.chatbot-bubble {
+  max-width: 85%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  line-height: 1.4;
+  font-size: 0.92em;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.chatbot-bubble.assistant {
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid #eadfd6;
+}
+
+.chatbot-bubble.user {
+  align-self: flex-end;
+  background: #a0522d;
+  color: #fff;
+}
+
+.chatbot-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #faf6f2;
+}
+
+.chatbot-suggestions button {
+  font-size: 0.8em;
+  padding: 6px 10px;
+  border-radius: 14px;
+}
+
+.chatbot-input {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+.chatbot-input input {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.chatbot-input button {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+/* Scraped product photo inside the card's image box */
+.product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Price comparison across stores */
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e0d0;
+}
+
+.compare-table tr.cheapest {
+  background: #eaf5ea;
+  font-weight: 600;
+}
+
+.compare-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.compare-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
